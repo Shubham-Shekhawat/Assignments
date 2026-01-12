@@ -1,0 +1,23 @@
+.kanban-board-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+/* Medium screens: two columns */
+@media (min-width: 768px) {
+  .kanban-board-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Laptop and above: three columns in a single row */
+@media (min-width: 1024px) {
+  .kanban-board-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.kanban-column {
+  width: 100%;
+}
